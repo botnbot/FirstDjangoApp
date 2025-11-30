@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+</head>
+<body>
+<div class="container mt-5">
+    <h1>Свяжитесь с нами</h1>
+    <form method="post" action="">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div class="mb-3">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button type="submit">Отправить</button>
+
+</form>
+</div>
+</body>
+</html>
